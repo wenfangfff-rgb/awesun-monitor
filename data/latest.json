@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T09:19:38.172311Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T11:33:01.829360Z",
   "source": "free-collector",
   "competitors": [
     {
@@ -217,14 +217,14 @@
       "ads": 86,
       "social": 73,
       "sentiment": 78,
-      "version": "15.84.319",
+      "version": "15.84.335",
       "lastReleaseDate": "2026-12-05T21:08:52+00:00"
     },
     "anydesk": {
       "rank": 5,
       "delta": 0,
       "rating": 2.8,
-      "reviews": 3542,
+      "reviews": 3541,
       "keywords": 179,
       "ads": 72,
       "social": 64,
@@ -265,8 +265,8 @@
       "ads": 20,
       "social": 58,
       "sentiment": 70,
-      "version": "1.5.3",
-      "lastReleaseDate": "2026-11-11T18:34:45Z"
+      "version": "1.5.4",
+      "lastReleaseDate": "2026-12-07T19:11:53Z"
     },
     "chrome-remote-desktop": {
       "rank": 2,
@@ -300,10 +300,36 @@
       "social": 68,
       "sentiment": 68,
       "version": "3.3.5.3",
-      "lastReleaseDate": "2026-11-18T09:41:37+00:00"
+      "lastReleaseDate": "2026-12-07T08:32:39+00:00"
     }
   },
   "signals": [
+    {
+      "id": "op-website-splashtop-4f3a9d97",
+      "competitorId": "splashtop",
+      "type": "官网动作",
+      "source": "Official Website",
+      "impact": "High",
+      "title": "Splashtop 官网重点页发生变化：Splashtop: Secure Remote Access & Remote Support Software",
+      "url": "https://www.splashtop.com/",
+      "summary": "上一标题：Splashtop: Secure Remote Access & Remote Support Software。识别主题：价格/套餐、折扣、下载入口、免费试用、企业版、安全、远程支持、无人值守、AI。Fast and secure solutions for remote work, remote support, remote learning & more at the best value. Splashtop remote access is #1 in user satisfaction.",
+      "recommendation": "检查页面是否涉及价格、折扣、下载入口、产品主张或转化路径变化，必要时同步调整 Awesun 对比页和投放落地页。",
+      "time": "页面变化",
+      "detectedAt": "2026-12-08T11:33:05.573525Z"
+    },
+    {
+      "id": "op-website-splashtop-5684dc29",
+      "competitorId": "splashtop",
+      "type": "官网动作",
+      "source": "Official Website",
+      "impact": "High",
+      "title": "Splashtop 官网重点页发生变化：Splashtop Pricing | Remote Access, Remote Support, Enterprise",
+      "url": "https://www.splashtop.com/pricing",
+      "summary": "上一标题：Splashtop Pricing | Remote Access, Remote Support, Enterprise。识别主题：价格/套餐、折扣、下载入口、免费试用、企业版、安全、远程支持、无人值守、AI。Splashtop Pricing: Compare affordable remote desktop, remote access, and remote support software plans for individuals, teams, IT, MSPs, and enterprises.",
+      "recommendation": "检查页面是否涉及价格、折扣、下载入口、产品主张或转化路径变化，必要时同步调整 Awesun 对比页和投放落地页。",
+      "time": "页面变化",
+      "detectedAt": "2026-12-08T11:33:05.886323Z"
+    },
     {
       "id": "op-website-chrome-remote-desktop-d0541e74",
       "competitorId": "chrome-remote-desktop",
@@ -315,7 +341,7 @@
       "summary": "上一标题：Chrome Remote Desktop。识别主题：折扣、下载入口、安全、远程支持、AI。https://remotedesktop.google.com/",
       "recommendation": "检查页面是否涉及价格、折扣、下载入口、产品主张或转化路径变化，必要时同步调整 Awesun 对比页和投放落地页。",
       "time": "页面变化",
-      "detectedAt": "2026-12-07T09:19:41.822342Z"
+      "detectedAt": "2026-12-08T11:33:08.717553Z"
     },
     {
       "id": "op-website-zoho-assist-c5c2a0e2",
@@ -328,7 +354,7 @@
       "summary": "上一标题：Best Remote Access Software | Remote Support Software - Zoho Assist。识别主题：价格/套餐、折扣、下载入口、免费试用、企业版、安全、远程支持、无人值守、AI。Zoho Assist is a secure and easy-to-use remote desktop software for IT and support teams. Access, control, and troubleshoot devices from anywhere with Zoho Assist.",
       "recommendation": "检查页面是否涉及价格、折扣、下载入口、产品主张或转化路径变化，必要时同步调整 Awesun 对比页和投放落地页。",
       "time": "页面变化",
-      "detectedAt": "2026-12-07T09:19:41.965944Z"
+      "detectedAt": "2026-12-08T11:33:08.846795Z"
     },
     {
       "id": "op-website-zoho-assist-44373ae4",
@@ -341,7 +367,7 @@
       "summary": "上一标题：Zoho Assist pricing | Free and affordable editions。识别主题：价格/套餐、折扣、下载入口、免费试用、企业版、安全、远程支持、无人值守、AI。Check out the plans and pricing of Zoho Assist, a free remote support and unattended access software, here.You can choose either Remote Support or Unattended Access or both.",
       "recommendation": "检查页面是否涉及价格、折扣、下载入口、产品主张或转化路径变化，必要时同步调整 Awesun 对比页和投放落地页。",
       "time": "页面变化",
-      "detectedAt": "2026-12-07T09:19:42.067496Z"
+      "detectedAt": "2026-12-08T11:33:08.936441Z"
     },
     {
       "id": "op-website-snapshot-teamviewer-fc23a969",
@@ -354,7 +380,7 @@
       "summary": "当前页面主题：价格/套餐、折扣、下载入口、免费试用、企业版、安全、远程支持、AI。Remote desktop access solutions by TeamViewer: connect to remote computers, provide remote support, and collaborate online ➤ Free for personal use!",
       "recommendation": "作为官网监控基线，后续页面标题、主张、价格/下载入口变化会进入推广动作时间线。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:39.131082Z"
+      "detectedAt": "2026-12-08T11:33:03.377379Z"
     },
     {
       "id": "op-website-snapshot-teamviewer-d5e0da5c",
@@ -367,33 +393,7 @@
       "summary": "当前页面主题：价格/套餐、折扣、下载入口、免费试用、企业版、安全、远程支持、无人值守、AI。Find the right TeamViewer license that meets your organization&#x27;s requirements. Buy directly online or contact us via call or message.",
       "recommendation": "作为官网监控基线，后续页面标题、主张、价格/下载入口变化会进入推广动作时间线。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:39.330787Z"
-    },
-    {
-      "id": "op-website-snapshot-splashtop-4d063f6c",
-      "competitorId": "splashtop",
-      "type": "官网动作",
-      "source": "Official Website",
-      "impact": "Medium",
-      "title": "Splashtop 官网重点页进入监控：Splashtop: Secure Remote Access & Remote Support Software",
-      "url": "https://www.splashtop.com/",
-      "summary": "当前页面主题：价格/套餐、折扣、下载入口、免费试用、企业版、安全、远程支持、无人值守、AI。Fast and secure solutions for remote work, remote support, remote learning & more at the best value. Splashtop remote access is #1 in user satisfaction.",
-      "recommendation": "作为官网监控基线，后续页面标题、主张、价格/下载入口变化会进入推广动作时间线。",
-      "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:39.793799Z"
-    },
-    {
-      "id": "op-website-snapshot-splashtop-1835a68b",
-      "competitorId": "splashtop",
-      "type": "官网动作",
-      "source": "Official Website",
-      "impact": "Medium",
-      "title": "Splashtop 官网重点页进入监控：Splashtop Pricing | Remote Access, Remote Support, Enterprise",
-      "url": "https://www.splashtop.com/pricing",
-      "summary": "当前页面主题：价格/套餐、折扣、下载入口、免费试用、企业版、安全、远程支持、无人值守、AI。Splashtop Pricing: Compare affordable remote desktop, remote access, and remote support software plans for individuals, teams, IT, MSPs, and enterprises.",
-      "recommendation": "作为官网监控基线，后续页面标题、主张、价格/下载入口变化会进入推广动作时间线。",
-      "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:39.846460Z"
+      "detectedAt": "2026-12-08T11:33:05.150946Z"
     },
     {
       "id": "op-website-snapshot-remotepc-c580b973",
@@ -406,7 +406,7 @@
       "summary": "当前页面主题：价格/套餐、折扣、下载入口、企业版、安全、远程支持、AI。Remote Access solution for your PC, Mac, Linux and mobile devices.",
       "recommendation": "作为官网监控基线，后续页面标题、主张、价格/下载入口变化会进入推广动作时间线。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:39.968583Z"
+      "detectedAt": "2026-12-08T11:33:06.327554Z"
     },
     {
       "id": "op-website-snapshot-remotepc-7e00fb86",
@@ -419,7 +419,7 @@
       "summary": "当前页面主题：价格/套餐、折扣、下载入口、免费试用、企业版、安全、远程支持、AI。Select from different pricing plans - RemotePC Consumer/Soho, RemotePC Team, RemotePC Enterprise - based on your needs",
       "recommendation": "作为官网监控基线，后续页面标题、主张、价格/下载入口变化会进入推广动作时间线。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:40.061885Z"
+      "detectedAt": "2026-12-08T11:33:06.635415Z"
     },
     {
       "id": "op-website-snapshot-rustdesk-ebe418c8",
@@ -432,7 +432,7 @@
       "summary": "当前页面主题：价格/套餐、折扣、下载入口、免费试用、企业版、安全、远程支持、无人值守、AI。RustDesk is open-source remote desktop software for your own self-hosted server, a TeamViewer and AnyDesk alternative for Windows, macOS, Linux and Android.",
       "recommendation": "作为官网监控基线，后续页面标题、主张、价格/下载入口变化会进入推广动作时间线。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:40.461495Z"
+      "detectedAt": "2026-12-08T11:33:07.030829Z"
     },
     {
       "id": "op-website-snapshot-rustdesk-246ce1f5",
@@ -445,7 +445,7 @@
       "summary": "当前页面主题：价格/套餐、折扣、下载入口、免费试用、企业版、远程支持、无人值守、AI。RustDesk pricing for self-hosted remote desktop, not SaaS: a free open-source plan or annual RustDesk Server Pro licenses with 2FA, SSO, LDAP and audit logs.",
       "recommendation": "作为官网监控基线，后续页面标题、主张、价格/下载入口变化会进入推广动作时间线。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:41.327297Z"
+      "detectedAt": "2026-12-08T11:33:07.845268Z"
     },
     {
       "id": "op-website-snapshot-chrome-remote-desktop-483908c3",
@@ -458,7 +458,7 @@
       "summary": "当前页面主题：折扣、下载入口、安全、远程支持、AI。https://remotedesktop.google.com/",
       "recommendation": "作为官网监控基线，后续页面标题、主张、价格/下载入口变化会进入推广动作时间线。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:41.822342Z"
+      "detectedAt": "2026-12-08T11:33:08.717553Z"
     },
     {
       "id": "op-website-snapshot-deskin-44af725b",
@@ -471,7 +471,7 @@
       "summary": "当前页面主题：价格/套餐、折扣、下载入口、免费试用、企业版、安全、远程支持、无人值守、AI。Best solution for remote work, support and design. DeskIn gives you the most simple, secure, smooth remote access experience you ever have.",
       "recommendation": "作为官网监控基线，后续页面标题、主张、价格/下载入口变化会进入推广动作时间线。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:42.404581Z"
+      "detectedAt": "2026-12-08T11:33:09.647805Z"
     },
     {
       "id": "op-website-snapshot-deskin-a200a680",
@@ -484,7 +484,20 @@
       "summary": "当前页面主题：价格/套餐、折扣、下载入口、企业版、安全、无人值守、AI。Explore DeskIn Personal pricing, from free to premium plans, featuring high-speed servers, 4K at 60 FPS, and advanced security for seamless remote access.",
       "recommendation": "作为官网监控基线，后续页面标题、主张、价格/下载入口变化会进入推广动作时间线。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:42.526611Z"
+      "detectedAt": "2026-12-08T11:33:09.920916Z"
+    },
+    {
+      "id": "op-website-splashtop-839f5629",
+      "competitorId": "splashtop",
+      "type": "官网动作",
+      "source": "Official Website",
+      "impact": "High",
+      "title": "Splashtop 官网重点页发生变化：Splashtop Blog | Remote Access Trends & Insights",
+      "url": "https://www.splashtop.com/blog",
+      "summary": "上一标题：Splashtop Blog | Remote Access Trends & Insights。识别主题：价格/套餐、折扣、下载入口、免费试用、企业版、安全、远程支持、AI。Learn about today&#x27;s remote access solutions! Get news and updates on how Splashtop is changing the future of remote access.",
+      "recommendation": "检查页面是否涉及价格、折扣、下载入口、产品主张或转化路径变化，必要时同步调整 Awesun 对比页和投放落地页。",
+      "time": "页面变化",
+      "detectedAt": "2026-12-08T11:33:06.242749Z"
     },
     {
       "id": "op-website-snapshot-teamviewer-d2e57c1b",
@@ -497,46 +510,46 @@
       "summary": "当前页面主题：价格/套餐、折扣、下载入口、免费试用、企业版、安全、远程支持、AI。Download the latest version of TeamViewer for Windows. Control and access your devices remotely.",
       "recommendation": "作为官网监控基线，后续页面标题、主张、价格/下载入口变化会进入推广动作时间线。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:39.540788Z"
+      "detectedAt": "2026-12-08T11:33:05.333474Z"
     },
     {
-      "id": "op-website-snapshot-splashtop-b203b22f",
+      "id": "op-content-splashtop-563b056c",
       "competitorId": "splashtop",
-      "type": "官网动作",
-      "source": "Official Website",
-      "impact": "Medium",
-      "title": "Splashtop 官网重点页进入监控：Splashtop Blog | Remote Access Trends & Insights",
-      "url": "https://www.splashtop.com/blog",
-      "summary": "当前页面主题：价格/套餐、折扣、下载入口、免费试用、企业版、安全、远程支持、AI。Learn about today&#x27;s remote access solutions! Get news and updates on how Splashtop is changing the future of remote access.",
-      "recommendation": "作为官网监控基线，后续页面标题、主张、价格/下载入口变化会进入推广动作时间线。",
-      "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:39.925609Z"
+      "type": "内容动作",
+      "source": "Website Content",
+      "impact": "High",
+      "title": "Splashtop 发布新内容：Bomgar Appliance Replacement",
+      "url": "https://www.splashtop.com/blog/bomgar-appliance-replacement",
+      "summary": "识别到近 7 天内容更新，发布时间 2026-12-07。暂未进入监控 SERP。来源列表页：https://www.splashtop.com/blog",
+      "recommendation": "复核标题、目标关键词、CTA 和竞品主张，判断 Awesun 是否需要跟进同类选题或对比页。",
+      "time": "2026-12-07",
+      "detectedAt": "2026-12-08T11:33:17.526769Z"
     },
     {
-      "id": "op-content-item-deskin-a2ed9747",
+      "id": "op-content-deskin-c3f79315",
       "competitorId": "deskin",
       "type": "内容动作",
       "source": "Website Content",
       "impact": "Low",
-      "title": "DeskIn 内容资产进入监控：remote gaming and cloud gaming",
-      "url": "https://deskin.io/resource/blog/remote-gaming-vs-cloud-gaming",
-      "summary": "未识别到明确发布时间，按内容资产基线展示。暂未进入监控 SERP。来源列表页：https://deskin.io/resource/blog",
-      "recommendation": "把该内容作为竞品内容库基线，后续新增、改版或进入 Google 搜索结果时再升级为重点动作。",
-      "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:57.483817Z"
+      "title": "DeskIn 新发现内容资产：How To Play Gta V On Mobile",
+      "url": "https://deskin.io/resource/blog/how-to-play-gta-v-on-mobile",
+      "summary": "本次采集首次发现该内容资产，尚未确认真实发布日期。暂未进入监控 SERP。来源列表页：https://deskin.io/resource/blog",
+      "recommendation": "复核标题、目标关键词、CTA 和竞品主张，判断 Awesun 是否需要跟进同类选题或对比页。",
+      "time": "首次发现",
+      "detectedAt": "2026-12-08T11:33:25.323080Z"
     },
     {
-      "id": "op-content-item-deskin-610a3d78",
+      "id": "op-content-deskin-69960d60",
       "competitorId": "deskin",
       "type": "内容动作",
       "source": "Website Content",
       "impact": "Low",
-      "title": "DeskIn 内容资产进入监控：Remote Play Lineage Classic On Mac Mobile",
-      "url": "https://deskin.io/resource/blog/remote-play-lineage-classic-on-mac-mobile",
-      "summary": "未识别到明确发布时间，按内容资产基线展示。暂未进入监控 SERP。来源列表页：https://deskin.io/resource/blog",
-      "recommendation": "把该内容作为竞品内容库基线，后续新增、改版或进入 Google 搜索结果时再升级为重点动作。",
-      "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:57.483708Z"
+      "title": "DeskIn 新发现内容资产：2 Easy Ways to Play Steam Games Remotely Anytime, Anywhere",
+      "url": "https://deskin.io/resource/blog/steam-remote-play",
+      "summary": "本次采集首次发现该内容资产，尚未确认真实发布日期。暂未进入监控 SERP。来源列表页：https://deskin.io/resource/blog",
+      "recommendation": "复核标题、目标关键词、CTA 和竞品主张，判断 Awesun 是否需要跟进同类选题或对比页。",
+      "time": "首次发现",
+      "detectedAt": "2026-12-08T11:33:25.323245Z"
     },
     {
       "id": "op-content-item-rustdesk-af54c23b",
@@ -549,7 +562,7 @@
       "summary": "未识别到明确发布时间，按内容资产基线展示。暂未进入监控 SERP。来源列表页：https://rustdesk.com/blog/",
       "recommendation": "把该内容作为竞品内容库基线，后续新增、改版或进入 Google 搜索结果时再升级为重点动作。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:55.584056Z"
+      "detectedAt": "2026-12-08T11:33:23.225016Z"
     },
     {
       "id": "op-content-item-rustdesk-5433f1c0",
@@ -562,20 +575,7 @@
       "summary": "未识别到明确发布时间，按内容资产基线展示。暂未进入监控 SERP。来源列表页：https://rustdesk.com/blog/",
       "recommendation": "把该内容作为竞品内容库基线，后续新增、改版或进入 Google 搜索结果时再升级为重点动作。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:55.583878Z"
-    },
-    {
-      "id": "op-content-item-splashtop-91ffb422",
-      "competitorId": "splashtop",
-      "type": "内容动作",
-      "source": "Website Content",
-      "impact": "Low",
-      "title": "Splashtop 内容资产进入监控：Psadt Intune",
-      "url": "https://www.splashtop.com/blog/psadt-intune",
-      "summary": "未识别到明确发布时间，按内容资产基线展示。暂未进入监控 SERP。来源列表页：https://www.splashtop.com/blog",
-      "recommendation": "把该内容作为竞品内容库基线，后续新增、改版或进入 Google 搜索结果时再升级为重点动作。",
-      "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:50.572007Z"
+      "detectedAt": "2026-12-08T11:33:23.224941Z"
     },
     {
       "id": "op-content-item-splashtop-79a1be99",
@@ -588,7 +588,7 @@
       "summary": "未识别到明确发布时间，按内容资产基线展示。暂未进入监控 SERP。来源列表页：https://www.splashtop.com/blog",
       "recommendation": "把该内容作为竞品内容库基线，后续新增、改版或进入 Google 搜索结果时再升级为重点动作。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:50.571929Z"
+      "detectedAt": "2026-12-08T11:33:17.525917Z"
     },
     {
       "id": "op-content-item-teamviewer-ca5b24e3",
@@ -601,7 +601,7 @@
       "summary": "未识别到明确发布时间，按内容资产基线展示。暂未进入监控 SERP。来源列表页：https://www.teamviewer.com/en/resources/",
       "recommendation": "把该内容作为竞品内容库基线，后续新增、改版或进入 Google 搜索结果时再升级为重点动作。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:48.770500Z"
+      "detectedAt": "2026-12-08T11:33:15.339610Z"
     },
     {
       "id": "op-content-item-teamviewer-132b9db6",
@@ -614,111 +614,181 @@
       "summary": "未识别到明确发布时间，按内容资产基线展示。暂未进入监控 SERP。来源列表页：https://www.teamviewer.com/en/resources/",
       "recommendation": "把该内容作为竞品内容库基线，后续新增、改版或进入 Google 搜索结果时再升级为重点动作。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:46.372728Z"
+      "detectedAt": "2026-12-08T11:33:13.889498Z"
     },
     {
-      "id": "op-content-item-deskin-9847f9f4",
+      "id": "op-content-deskin-b2e9fed1",
       "competitorId": "deskin",
       "type": "内容动作",
       "source": "Website Content",
       "impact": "Low",
-      "title": "DeskIn 内容资产进入监控：Play Gears Of War E Day On Mobile",
-      "url": "https://deskin.io/resource/blog/play-gears-of-war-e-day-on-mobile",
-      "summary": "未识别到明确发布时间，按内容资产基线展示。暂未进入监控 SERP。来源列表页：https://deskin.io/resource/blog",
-      "recommendation": "把该内容作为竞品内容库基线，后续新增、改版或进入 Google 搜索结果时再升级为重点动作。",
-      "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:57.483639Z"
+      "title": "DeskIn 新发现内容资产：how to set up dual monitors for gaming",
+      "url": "https://deskin.io/resource/blog/set-up-dual-monitor-for-gaming",
+      "summary": "本次采集首次发现该内容资产，尚未确认真实发布日期。暂未进入监控 SERP。来源列表页：https://deskin.io/resource/blog",
+      "recommendation": "复核标题、目标关键词、CTA 和竞品主张，判断 Awesun 是否需要跟进同类选题或对比页。",
+      "time": "首次发现",
+      "detectedAt": "2026-12-08T11:33:25.323689Z"
     },
     {
-      "id": "op-content-item-deskin-4a56333f",
+      "id": "op-content-deskin-3adf9240",
       "competitorId": "deskin",
       "type": "内容动作",
       "source": "Website Content",
       "impact": "Low",
-      "title": "DeskIn 内容资产进入监控：Play Spider Man 2 On Mac Ipad",
-      "url": "https://deskin.io/resource/blog/play-spider-man-2-on-mac-ipad",
-      "summary": "未识别到明确发布时间，按内容资产基线展示。暂未进入监控 SERP。来源列表页：https://deskin.io/resource/blog",
-      "recommendation": "把该内容作为竞品内容库基线，后续新增、改版或进入 Google 搜索结果时再升级为重点动作。",
-      "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:57.483562Z"
+      "title": "DeskIn 新发现内容资产：How To Play Gta 6 On Mobile",
+      "url": "https://deskin.io/resource/blog/how-to-play-gta-6-on-mobile",
+      "summary": "本次采集首次发现该内容资产，尚未确认真实发布日期。暂未进入监控 SERP。来源列表页：https://deskin.io/resource/blog",
+      "recommendation": "复核标题、目标关键词、CTA 和竞品主张，判断 Awesun 是否需要跟进同类选题或对比页。",
+      "time": "首次发现",
+      "detectedAt": "2026-12-08T11:33:25.323835Z"
     },
     {
-      "id": "op-content-item-deskin-cdc23b7d",
+      "id": "op-content-deskin-c1213133",
       "competitorId": "deskin",
       "type": "内容动作",
       "source": "Website Content",
       "impact": "Low",
-      "title": "DeskIn 内容资产进入监控：Play Rainbow Six Siege On Mac Ipad",
-      "url": "https://deskin.io/resource/blog/play-rainbow-six-siege-on-mac-ipad",
-      "summary": "未识别到明确发布时间，按内容资产基线展示。暂未进入监控 SERP。来源列表页：https://deskin.io/resource/blog",
-      "recommendation": "把该内容作为竞品内容库基线，后续新增、改版或进入 Google 搜索结果时再升级为重点动作。",
-      "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:57.483486Z"
+      "title": "DeskIn 新发现内容资产：How to Play Every MapleStory Version on iPhone, iPad, and Android",
+      "url": "https://deskin.io/resource/blog/how-to-play-maplestory-on-mobile",
+      "summary": "本次采集首次发现该内容资产，尚未确认真实发布日期。暂未进入监控 SERP。来源列表页：https://deskin.io/resource/blog",
+      "recommendation": "复核标题、目标关键词、CTA 和竞品主张，判断 Awesun 是否需要跟进同类选题或对比页。",
+      "time": "首次发现",
+      "detectedAt": "2026-12-08T11:33:25.324267Z"
     },
     {
-      "id": "op-content-item-deskin-d89d637b",
+      "id": "op-content-item-deskin-62374d6f",
       "competitorId": "deskin",
       "type": "内容动作",
       "source": "Website Content",
       "impact": "Low",
-      "title": "DeskIn 内容资产进入监控：Play Rust On Mobile Ipad",
-      "url": "https://deskin.io/resource/blog/play-rust-on-mobile-ipad",
+      "title": "DeskIn 内容资产进入监控：MapleStory Worlds vs. Artale: Platforms, Progression, and Key Differences",
+      "url": "https://deskin.io/resource/blog/what-is-the-difference-between-maplestory-world-and-maplestory-artale",
       "summary": "未识别到明确发布时间，按内容资产基线展示。暂未进入监控 SERP。来源列表页：https://deskin.io/resource/blog",
       "recommendation": "把该内容作为竞品内容库基线，后续新增、改版或进入 Google 搜索结果时再升级为重点动作。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:57.483408Z"
+      "detectedAt": "2026-12-08T11:33:25.322544Z"
     },
     {
-      "id": "op-content-item-deskin-63c43d94",
+      "id": "op-content-item-deskin-3e19421c",
       "competitorId": "deskin",
       "type": "内容动作",
       "source": "Website Content",
       "impact": "Low",
-      "title": "DeskIn 内容资产进入监控：Play Cyberpunk 2077 On Mac Ipad",
-      "url": "https://deskin.io/resource/blog/play-cyberpunk-2077-on-mac-ipad",
+      "title": "DeskIn 内容资产进入监控：How to Play MapleStory with a Controller on Mac, iPhone, iPad, and Android",
+      "url": "https://deskin.io/resource/blog/how-to-play-maplestory-with-game-controller-on-mac",
       "summary": "未识别到明确发布时间，按内容资产基线展示。暂未进入监控 SERP。来源列表页：https://deskin.io/resource/blog",
       "recommendation": "把该内容作为竞品内容库基线，后续新增、改版或进入 Google 搜索结果时再升级为重点动作。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:57.483330Z"
+      "detectedAt": "2026-12-08T11:33:25.322456Z"
     },
     {
-      "id": "op-content-item-deskin-51da2374",
+      "id": "op-content-item-deskin-4337d938",
       "competitorId": "deskin",
       "type": "内容动作",
       "source": "Website Content",
       "impact": "Low",
-      "title": "DeskIn 内容资产进入监控：Play Palworld On Mac Ipad Mobile",
-      "url": "https://deskin.io/resource/blog/play-palworld-on-mac-ipad-mobile",
+      "title": "DeskIn 内容资产进入监控：How to Play MapleStory on Mac",
+      "url": "https://deskin.io/resource/blog/how-to-play-maplestory-on-mac",
       "summary": "未识别到明确发布时间，按内容资产基线展示。暂未进入监控 SERP。来源列表页：https://deskin.io/resource/blog",
       "recommendation": "把该内容作为竞品内容库基线，后续新增、改版或进入 Google 搜索结果时再升级为重点动作。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:57.483192Z"
+      "detectedAt": "2026-12-08T11:33:25.322422Z"
     },
     {
-      "id": "op-content-item-deskin-158cfa29",
+      "id": "op-content-item-deskin-c1213133",
       "competitorId": "deskin",
       "type": "内容动作",
       "source": "Website Content",
       "impact": "Low",
-      "title": "DeskIn 内容资产进入监控：Wake-on-LAN setup guide",
-      "url": "https://deskin.io/resource/blog/how-to-remote-boot-pc-using-deskin-wake-on-lan-set-up-guide",
+      "title": "DeskIn 内容资产进入监控：How to Play Every MapleStory Version on iPhone, iPad, and Android",
+      "url": "https://deskin.io/resource/blog/how-to-play-maplestory-on-mobile",
       "summary": "未识别到明确发布时间，按内容资产基线展示。暂未进入监控 SERP。来源列表页：https://deskin.io/resource/blog",
       "recommendation": "把该内容作为竞品内容库基线，后续新增、改版或进入 Google 搜索结果时再升级为重点动作。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:57.483071Z"
+      "detectedAt": "2026-12-08T11:33:25.322399Z"
     },
     {
-      "id": "op-content-item-deskin-05c6c61a",
+      "id": "op-content-item-deskin-29b624dd",
       "competitorId": "deskin",
       "type": "内容动作",
       "source": "Website Content",
       "impact": "Low",
-      "title": "DeskIn 内容资产进入监控：Play Pubg Pc On Ipad Mobile",
-      "url": "https://deskin.io/resource/blog/play-pubg-pc-on-ipad-mobile",
+      "title": "DeskIn 内容资产进入监控：How To Fix Maplestory Mobile Overheating",
+      "url": "https://deskin.io/resource/blog/how-to-fix-maplestory-mobile-overheating",
       "summary": "未识别到明确发布时间，按内容资产基线展示。暂未进入监控 SERP。来源列表页：https://deskin.io/resource/blog",
       "recommendation": "把该内容作为竞品内容库基线，后续新增、改版或进入 Google 搜索结果时再升级为重点动作。",
       "time": "监控基线",
-      "detectedAt": "2026-12-07T09:19:57.482664Z"
+      "detectedAt": "2026-12-08T11:33:25.322368Z"
+    },
+    {
+      "id": "social-google news-anydesk-6a9c80cb",
+      "competitorId": "anydesk",
+      "market": "TW",
+      "type": "社媒/PR",
+      "source": "Google News",
+      "impact": "Medium",
+      "title": "TeamViewer 出現重大資安漏洞？3 款遠端桌面軟體推薦與比較 - Mobile01",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uQTJjQ2o5emlxNEV2Vk5hZ1lVcDVINlJOYlZGNmJ1UzMtLUQwWXZTM0xsWVpiZjdqbWRKMGdqd0pDa2F2d1E3NjAzeHF5cU4weFFmSnFsNVluZEt3V25wZ3hyVk1vMGc?oc=5",
+      "summary": "TW 媒体/PR 线索：Mobile01",
+      "recommendation": "复核内容主题和互动表现，判断是否跟进社媒、PR 或内容选题。",
+      "time": "2026-12-08",
+      "detectedAt": "2026-12-08T09:50:04+00:00"
+    },
+    {
+      "id": "social-google news-splashtop-9e17f867",
+      "competitorId": "splashtop",
+      "market": "US",
+      "type": "社媒/PR",
+      "source": "Google News",
+      "impact": "Medium",
+      "title": "Splashtop Named a Regional Leader in EMEA for Remote Support and Earns First Patch Management Leader Placement in G2 Winter 2027 Reports - The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPMk1qZmN1WWF3ZFJWRkhQRkxDNUtIVVAxby1TQ28za0tvX1dPdmEzYWllOGxCUWdMQnZRNGs5MUoxUU9pbDZMVVY3R28xbHVqdzZLSVNySURvUUUxWjVCX0k5WUlIZDE3bVBqNTdJSjc0My1zZTBkT2U1X3dubFVQOTFIZGJDTHA2ZkZlOUEzU3Q1eVlaTEg4MV9iZGxTQlg5MDgxcjdNWHBLNnh1dUVvTGE2VjVTczNUVWZWTW1QZFBSaU9WN1BrN0Z1bXRzYUQ3MGVyd3VmX1dNSm5KYzlsWUhrR0N5dHVyMnAyNjJjM0F6dDRyaHdGU1dhV1NscF9ndEgyTkFGMTB2alFuWWtRaHo5WHhyaFA0TGVKb0Zhb3VFa0NqTUN2cjVzQjlsRHoybjRSZE52M084d9IBugJBVV95cUxPMk1qZmN1WWF3ZFJWRkhQRkxDNUtIVVAxby1TQ28za0tvX1dPdmEzYWllOGxCUWdMQnZRNGs5MUoxUU9pbDZMVVY3R28xbHVqdzZLSVNySURvUUUxWjVCX0k5WUlIZDE3bVBqNTdJSjc0My1zZTBkT2U1X3dubFVQOTFIZGJDTHA2ZkZlOUEzU3Q1eVlaTEg4MV9iZGxTQlg5MDgxcjdNWHBLNnh1dUVvTGE2VjVTczNUVWZWTW1QZFBSaU9WN1BrN0Z1bXRzYUQ3MGVyd3VmX1dNSm5KYzlsWUhrR0N5dHVyMnAyNjJjM0F6dDRyaHdGU1dhV1NscF9ndEgyTkFGMTB2alFuWWtRaHo5WHhyaFA0TGVKb0Zhb3VFa0NqTUN2cjVzQjlsRHoybjRSZE52M084dw?oc=5",
+      "summary": "US 媒体/PR 线索：The Manila Times",
+      "recommendation": "复核内容主题和互动表现，判断是否跟进社媒、PR 或内容选题。",
+      "time": "2026-12-08",
+      "detectedAt": "2026-12-08T07:15:18+00:00"
+    },
+    {
+      "id": "social-google news-teamviewer-1eeddf50",
+      "competitorId": "teamviewer",
+      "market": "TW",
+      "type": "社媒/PR",
+      "source": "Google News",
+      "impact": "Medium",
+      "title": "TeamViewer 用戶快更新！官方證實最高等級資安漏洞，駭客可透過網路遠端入侵電腦 - 電腦王阿達",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQRFQ1cy1BcUQzS3ItVXR1UFB6MExlcGNndGt1TnE0RWJ0V3NWbjBjc3gxQkZlV2FHeE5xYm9SRUpKaVQzdjJpV1NOZmlzcGlLMlE?oc=5",
+      "summary": "TW 媒体/PR 线索：電腦王阿達",
+      "recommendation": "复核内容主题和互动表现，判断是否跟进社媒、PR 或内容选题。",
+      "time": "2026-12-08",
+      "detectedAt": "2026-12-08T01:03:27+00:00"
+    },
+    {
+      "id": "social-google news-teamviewer-6a9c80cb",
+      "competitorId": "teamviewer",
+      "market": "TW",
+      "type": "社媒/PR",
+      "source": "Google News",
+      "impact": "Medium",
+      "title": "TeamViewer 出現重大資安漏洞？3 款遠端桌面軟體推薦與比較 - Mobile01",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uQTJjQ2o5emlxNEV2Vk5hZ1lVcDVINlJOYlZGNmJ1UzMtLUQwWXZTM0xsWVpiZjdqbWRKMGdqd0pDa2F2d1E3NjAzeHF5cU4weFFmSnFsNVluZEt3V25wZ3hyVk1vMGc?oc=5",
+      "summary": "TW 媒体/PR 线索：Mobile01",
+      "recommendation": "复核内容主题和互动表现，判断是否跟进社媒、PR 或内容选题。",
+      "time": "2026-12-08",
+      "detectedAt": "2026-12-08T09:50:04+00:00"
+    },
+    {
+      "id": "social-google news-teamviewer-c80ecae6",
+      "competitorId": "teamviewer",
+      "market": "US",
+      "type": "社媒/PR",
+      "source": "Google News",
+      "impact": "Medium",
+      "title": "TeamViewer’s worst-case vulnerability sparks urgent update warning - Cybernews",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOemFZTk9VRXM2LU5ZcllPbExqd1EtZThfRHAwekg5UDFaN0xyVEF0a2xvd1d3b25KRlZpSWNXNjM4ZzZtN181el8yZmNEWGZHbUhhODVPdXFQYTRpTm9ZTWNZVTlwM1dqZWQtV3lGSFhOTEV5TjV1RDRFYTJidVN6c1Z3OEs?oc=5",
+      "summary": "US 媒体/PR 线索：Cybernews",
+      "recommendation": "复核内容主题和互动表现，判断是否跟进社媒、PR 或内容选题。",
+      "time": "2026-12-07",
+      "detectedAt": "2026-12-07T14:31:04+00:00"
     },
     {
       "id": "social-google news-rustdesk-b44a6d8a",
@@ -788,20 +858,6 @@
       "recommendation": "提取用户痛点，判断是否可用于 Awesun 商店文案、FAQ、对比页或投放反击素材。",
       "time": "2026-12-05",
       "detectedAt": "2026-12-05T18:04:04+00:00",
-      "sourceNote": "来源：Google Play scraper，暂无直达链接"
-    },
-    {
-      "id": "op-review-anydesk-1c23c4e5",
-      "competitorId": "anydesk",
-      "type": "口碑动作",
-      "source": "Google Play",
-      "impact": "High",
-      "title": "AnyDesk 出现低星评论：用户体验问题",
-      "url": "",
-      "summary": "评分 1 星；评论日期 2026-12-05。did not download this（来源：Google Play scraper，暂无直达链接）",
-      "recommendation": "提取用户痛点，判断是否可用于 Awesun 商店文案、FAQ、对比页或投放反击素材。",
-      "time": "2026-12-05",
-      "detectedAt": "2026-12-05T16:52:00+00:00",
       "sourceNote": "来源：Google Play scraper，暂无直达链接"
     },
     {
@@ -875,6 +931,34 @@
       "sourceNote": "来源：Google Play scraper，暂无直达链接"
     },
     {
+      "id": "op-review-anydesk-af736e35",
+      "competitorId": "anydesk",
+      "type": "口碑动作",
+      "source": "Google Play",
+      "impact": "High",
+      "title": "AnyDesk 出现低星评论：用户体验问题",
+      "url": "",
+      "summary": "版本 9.1.0；评分 1 星；评论日期 2026-12-03。no dura nada（来源：Google Play scraper，暂无直达链接）",
+      "recommendation": "提取用户痛点，判断是否可用于 Awesun 商店文案、FAQ、对比页或投放反击素材。",
+      "time": "2026-12-03",
+      "detectedAt": "2026-12-03T16:34:49+00:00",
+      "sourceNote": "来源：Google Play scraper，暂无直达链接"
+    },
+    {
+      "id": "social-google news-teamviewer-1f6f0f69",
+      "competitorId": "teamviewer",
+      "market": "US",
+      "type": "社媒/PR",
+      "source": "Google News",
+      "impact": "Medium",
+      "title": "FBI Warns About Outdated Windows 7 OS and TeamViewer - CISO Mag",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSjc5SXRmMTUtSEw5NVJsRF9WT01mOHZ2amFqb0l4MGFiVUh6bXduN1RFYk1WaUtMNGlVaDdXRF9meUE1MGVHcGYtWGlybUE5V3ZoUmNqS0g4ZUdJaFJpTTNRcWZSaWQ3WkFfOGNJQkNRelhETjJFNXdQWnZCbmlzYXdpRdIBgwFBVV95cUxPSjc5SXRmMTUtSEw5NVJsRF9WT01mOHZ2amFqb0l4MGFiVUh6bXduN1RFYk1WaUtMNGlVaDdXRF9meUE1MGVHcGYtWGlybUE5V3ZoUmNqS0g4ZUdJaFJpTTNRcWZSaWQ3WkFfOGNJQkNRelhETjJFNXdQWnZCbmlzYXdpRQ?oc=5",
+      "summary": "US 媒体/PR 线索：CISO Mag",
+      "recommendation": "复核内容主题和互动表现，判断是否跟进社媒、PR 或内容选题。",
+      "time": "2026-12-03",
+      "detectedAt": "2026-12-03T04:08:06+00:00"
+    },
+    {
       "id": "op-review-splashtop-a17a05d0",
       "competitorId": "splashtop",
       "type": "口碑动作",
@@ -917,20 +1001,6 @@
       "sourceNote": "来源：Google Play scraper，暂无直达链接"
     },
     {
-      "id": "social-google news-teamviewer-fdebb4ca",
-      "competitorId": "teamviewer",
-      "market": "US",
-      "type": "社媒/PR",
-      "source": "Google News",
-      "impact": "Medium",
-      "title": "I put RustDesk up against AnyDesk and TeamViewer, and the results were not what I expected - How-To Geek",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT1pVQjFCNXI1RjYxSUp5bTBPQy1VbjdVMkVaSWpVNlR4ZmdmTlU2UE5idFNwNnJTd0V1SHlGczhNYnkzNkZ4SmFzUE9GUW54d25qT0N6aURiSWNQNlY1WTdYQ3ZIMDdmaFY4U092X0pJbGVJOEt2aTE5Z0ZqWHRQTzhmM0xtRkM3TUVtZHBXOTdjNXllM2lON3oweXBCSG9l?oc=5",
-      "summary": "US 媒体/PR 线索：How-To Geek",
-      "recommendation": "复核内容主题和互动表现，判断是否跟进社媒、PR 或内容选题。",
-      "time": "2026-12-01",
-      "detectedAt": "2026-12-01T07:00:15+00:00"
-    },
-    {
       "id": "social-google news-anydesk-fdebb4ca",
       "competitorId": "anydesk",
       "market": "US",
@@ -947,6 +1017,20 @@
     {
       "id": "social-google news-rustdesk-fdebb4ca",
       "competitorId": "rustdesk",
+      "market": "US",
+      "type": "社媒/PR",
+      "source": "Google News",
+      "impact": "Medium",
+      "title": "I put RustDesk up against AnyDesk and TeamViewer, and the results were not what I expected - How-To Geek",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT1pVQjFCNXI1RjYxSUp5bTBPQy1VbjdVMkVaSWpVNlR4ZmdmTlU2UE5idFNwNnJTd0V1SHlGczhNYnkzNkZ4SmFzUE9GUW54d25qT0N6aURiSWNQNlY1WTdYQ3ZIMDdmaFY4U092X0pJbGVJOEt2aTE5Z0ZqWHRQTzhmM0xtRkM3TUVtZHBXOTdjNXllM2lON3oweXBCSG9l?oc=5",
+      "summary": "US 媒体/PR 线索：How-To Geek",
+      "recommendation": "复核内容主题和互动表现，判断是否跟进社媒、PR 或内容选题。",
+      "time": "2026-12-01",
+      "detectedAt": "2026-12-01T07:00:15+00:00"
+    },
+    {
+      "id": "social-google news-teamviewer-fdebb4ca",
+      "competitorId": "teamviewer",
       "market": "US",
       "type": "社媒/PR",
       "source": "Google News",
@@ -1393,20 +1477,6 @@
       "detectedAt": "2026-11-28T08:38:07.119264Z"
     },
     {
-      "id": "social-google news-teamviewer-0e61f298",
-      "competitorId": "teamviewer",
-      "market": "US",
-      "type": "社媒/PR",
-      "source": "Google News",
-      "impact": "Medium",
-      "title": "The 4 Best Apps to Remotely View a Webcam on iOS and Android in 2026 - Online Tech Tips",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONVFxSTBfS3IzZDhEWmdjMVNmaFAxeU0tUjVwcEIzMl9TR3A0cm9IRXJ5bWNwME8td21sWGJySmNaOHdiZmN1NHgwSS1yQzFuTFZETHpIVHIzcFBzUUNaM2FDbk1uMXhsdVM1cVVUb0pTVkxPaDVkaE93U3E3YUtPQ21Rd3dZUEtqZDQ4Y3gxUVlacDV3?oc=5",
-      "summary": "US 媒体/PR 线索：Online Tech Tips",
-      "recommendation": "复核内容主题和互动表现，判断是否跟进社媒、PR 或内容选题。",
-      "time": "2026-11-27",
-      "detectedAt": "2026-11-27T00:00:00+00:00"
-    },
-    {
       "id": "social-google news-splashtop-0e61f298",
       "competitorId": "splashtop",
       "market": "US",
@@ -1432,7 +1502,7 @@
       "summary": "TW 媒体/PR 线索：蘋果仁",
       "recommendation": "复核内容主题和互动表现，判断是否跟进社媒、PR 或内容选题。",
       "time": "2026-11-26",
-      "detectedAt": "2026-11-26T08:00:00+00:00"
+      "detectedAt": "2026-11-26T09:20:16+00:00"
     }
   ],
   "keywordInsights": [
@@ -1491,13 +1561,13 @@
     },
     {
       "title": "内容产出与效果",
-      "level": "Medium",
-      "body": "当前发现 0 条新增内容，其中 0 条已在监控 SERP 中出现；优先跟进进入前 20 的竞品内容。"
+      "level": "High",
+      "body": "当前发现 6 条新增内容，其中 0 条已在监控 SERP 中出现；优先跟进进入前 20 的竞品内容。"
     },
     {
       "title": "免费商店与社媒监控",
       "level": "High",
-      "body": "当前累计 909 条评论和 135 条 YouTube 动态；低星评论可沉淀为 Awesun 反击卖点。"
+      "body": "当前累计 909 条评论和 141 条 YouTube 动态；低星评论可沉淀为 Awesun 反击卖点。"
     }
   ],
   "socialSignals": [
@@ -2707,6 +2777,60 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55VHBHUVNWcENubUFqRmx4X3hzNEx5VHFXWW9iTENaakZFSWQwZExvREUxcUZRUWtHVnpKRTA5OVJpZWZ1LWNsVElQTExvWG9OaURF?oc=5",
       "publishedAt": "2026-12-07T09:18:01+00:00",
       "market": "US"
+    },
+    {
+      "competitorId": "teamviewer",
+      "source": "Google News",
+      "title": "TeamViewer’s worst-case vulnerability sparks urgent update warning - Cybernews",
+      "summary": "US 媒体/PR 线索：Cybernews",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOemFZTk9VRXM2LU5ZcllPbExqd1EtZThfRHAwekg5UDFaN0xyVEF0a2xvd1d3b25KRlZpSWNXNjM4ZzZtN181el8yZmNEWGZHbUhhODVPdXFQYTRpTm9ZTWNZVTlwM1dqZWQtV3lGSFhOTEV5TjV1RDRFYTJidVN6c1Z3OEs?oc=5",
+      "publishedAt": "2026-12-07T14:31:04+00:00",
+      "market": "US"
+    },
+    {
+      "competitorId": "teamviewer",
+      "source": "Google News",
+      "title": "FBI Warns About Outdated Windows 7 OS and TeamViewer - CISO Mag",
+      "summary": "US 媒体/PR 线索：CISO Mag",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSjc5SXRmMTUtSEw5NVJsRF9WT01mOHZ2amFqb0l4MGFiVUh6bXduN1RFYk1WaUtMNGlVaDdXRF9meUE1MGVHcGYtWGlybUE5V3ZoUmNqS0g4ZUdJaFJpTTNRcWZSaWQ3WkFfOGNJQkNRelhETjJFNXdQWnZCbmlzYXdpRdIBgwFBVV95cUxPSjc5SXRmMTUtSEw5NVJsRF9WT01mOHZ2amFqb0l4MGFiVUh6bXduN1RFYk1WaUtMNGlVaDdXRF9meUE1MGVHcGYtWGlybUE5V3ZoUmNqS0g4ZUdJaFJpTTNRcWZSaWQ3WkFfOGNJQkNRelhETjJFNXdQWnZCbmlzYXdpRQ?oc=5",
+      "publishedAt": "2026-12-03T04:08:06+00:00",
+      "market": "US"
+    },
+    {
+      "competitorId": "teamviewer",
+      "source": "Google News",
+      "title": "TeamViewer 用戶快更新！官方證實最高等級資安漏洞，駭客可透過網路遠端入侵電腦 - 電腦王阿達",
+      "summary": "TW 媒体/PR 线索：電腦王阿達",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQRFQ1cy1BcUQzS3ItVXR1UFB6MExlcGNndGt1TnE0RWJ0V3NWbjBjc3gxQkZlV2FHeE5xYm9SRUpKaVQzdjJpV1NOZmlzcGlLMlE?oc=5",
+      "publishedAt": "2026-12-08T01:03:27+00:00",
+      "market": "TW"
+    },
+    {
+      "competitorId": "teamviewer",
+      "source": "Google News",
+      "title": "TeamViewer 出現重大資安漏洞？3 款遠端桌面軟體推薦與比較 - Mobile01",
+      "summary": "TW 媒体/PR 线索：Mobile01",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uQTJjQ2o5emlxNEV2Vk5hZ1lVcDVINlJOYlZGNmJ1UzMtLUQwWXZTM0xsWVpiZjdqbWRKMGdqd0pDa2F2d1E3NjAzeHF5cU4weFFmSnFsNVluZEt3V25wZ3hyVk1vMGc?oc=5",
+      "publishedAt": "2026-12-08T09:50:04+00:00",
+      "market": "TW"
+    },
+    {
+      "competitorId": "anydesk",
+      "source": "Google News",
+      "title": "TeamViewer 出現重大資安漏洞？3 款遠端桌面軟體推薦與比較 - Mobile01",
+      "summary": "TW 媒体/PR 线索：Mobile01",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uQTJjQ2o5emlxNEV2Vk5hZ1lVcDVINlJOYlZGNmJ1UzMtLUQwWXZTM0xsWVpiZjdqbWRKMGdqd0pDa2F2d1E3NjAzeHF5cU4weFFmSnFsNVluZEt3V25wZ3hyVk1vMGc?oc=5",
+      "publishedAt": "2026-12-08T09:50:04+00:00",
+      "market": "TW"
+    },
+    {
+      "competitorId": "splashtop",
+      "source": "Google News",
+      "title": "Splashtop Named a Regional Leader in EMEA for Remote Support and Earns First Patch Management Leader Placement in G2 Winter 2027 Reports - The Manila Times",
+      "summary": "US 媒体/PR 线索：The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPMk1qZmN1WWF3ZFJWRkhQRkxDNUtIVVAxby1TQ28za0tvX1dPdmEzYWllOGxCUWdMQnZRNGs5MUoxUU9pbDZMVVY3R28xbHVqdzZLSVNySURvUUUxWjVCX0k5WUlIZDE3bVBqNTdJSjc0My1zZTBkT2U1X3dubFVQOTFIZGJDTHA2ZkZlOUEzU3Q1eVlaTEg4MV9iZGxTQlg5MDgxcjdNWHBLNnh1dUVvTGE2VjVTczNUVWZWTW1QZFBSaU9WN1BrN0Z1bXRzYUQ3MGVyd3VmX1dNSm5KYzlsWUhrR0N5dHVyMnAyNjJjM0F6dDRyaHdGU1dhV1NscF9ndEgyTkFGMTB2alFuWWtRaHo5WHhyaFA0TGVKb0Zhb3VFa0NqTUN2cjVzQjlsRHoybjRSZE52M084d9IBugJBVV95cUxPMk1qZmN1WWF3ZFJWRkhQRkxDNUtIVVAxby1TQ28za0tvX1dPdmEzYWllOGxCUWdMQnZRNGs5MUoxUU9pbDZMVVY3R28xbHVqdzZLSVNySURvUUUxWjVCX0k5WUlIZDE3bVBqNTdJSjc0My1zZTBkT2U1X3dubFVQOTFIZGJDTHA2ZkZlOUEzU3Q1eVlaTEg4MV9iZGxTQlg5MDgxcjdNWHBLNnh1dUVvTGE2VjVTczNUVWZWTW1QZFBSaU9WN1BrN0Z1bXRzYUQ3MGVyd3VmX1dNSm5KYzlsWUhrR0N5dHVyMnAyNjJjM0F6dDRyaHdGU1dhV1NscF9ndEgyTkFGMTB2alFuWWtRaHo5WHhyaFA0TGVKb0Zhb3VFa0NqTUN2cjVzQjlsRHoybjRSZE52M084dw?oc=5",
+      "publishedAt": "2026-12-08T07:15:18+00:00",
+      "market": "US"
     }
   ],
   "reviewSignals": [
@@ -2784,16 +2908,6 @@
       "competitorId": "anydesk",
       "source": "Google Play",
       "title": "Google Play 低星评论",
-      "summary": "did not download this",
-      "rating": 1,
-      "version": null,
-      "publishedAt": "2026-12-05T16:52:00+00:00",
-      "sourceNote": "来源：Google Play scraper，暂无直达链接"
-    },
-    {
-      "competitorId": "anydesk",
-      "source": "Google Play",
-      "title": "Google Play 低星评论",
       "summary": "feels like a scam app doesn't feel right to use",
       "rating": 1,
       "version": null,
@@ -2808,6 +2922,16 @@
       "rating": 1,
       "version": null,
       "publishedAt": "2026-12-03T17:38:09+00:00",
+      "sourceNote": "来源：Google Play scraper，暂无直达链接"
+    },
+    {
+      "competitorId": "anydesk",
+      "source": "Google Play",
+      "title": "Google Play 低星评论",
+      "summary": "no dura nada",
+      "rating": 1,
+      "version": "9.1.0",
+      "publishedAt": "2026-12-03T16:34:49+00:00",
       "sourceNote": "来源：Google Play scraper，暂无直达链接"
     },
     {
@@ -2841,6 +2965,16 @@
       "sourceNote": "来源：Google Play scraper，暂无直达链接"
     },
     {
+      "competitorId": "anydesk",
+      "source": "Google Play",
+      "title": "Google Play 低星评论",
+      "summary": "did not download this",
+      "rating": 1,
+      "version": null,
+      "publishedAt": "2026-12-05T16:52:00+00:00",
+      "sourceNote": "来源：Google Play scraper，暂无直达链接"
+    },
+    {
       "competitorId": "teamviewer",
       "source": "Google Play",
       "title": "Google Play 新评论",
@@ -2868,16 +3002,6 @@
       "rating": 1,
       "version": "9.1.0",
       "publishedAt": "2026-12-03T17:46:44+00:00",
-      "sourceNote": "来源：Google Play scraper，暂无直达链接"
-    },
-    {
-      "competitorId": "anydesk",
-      "source": "Google Play",
-      "title": "Google Play 低星评论",
-      "summary": "no dura nada",
-      "rating": 1,
-      "version": "9.1.0",
-      "publishedAt": "2026-12-03T16:34:49+00:00",
       "sourceNote": "来源：Google Play scraper，暂无直达链接"
     },
     {
@@ -11570,7 +11694,7 @@
         "h1": "Fix it before they feel it",
         "description": "Remote desktop access solutions by TeamViewer: connect to remote computers, provide remote support, and collaborate online ➤ Free for personal use!",
         "hash": "9ad3d95c6fc79c03c1f14ab017cf86a54bb19da60440617c37f6c3b8b77b92b9",
-        "size": 2415194,
+        "size": 2432258,
         "keywords": [
           "价格/套餐",
           "折扣",
@@ -11581,7 +11705,7 @@
           "远程支持",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:39.131082Z"
+        "collectedAt": "2026-12-08T11:33:03.377379Z"
       },
       "https://www.teamviewer.com/en/pricing/": {
         "url": "https://www.teamviewer.com/en/pricing/",
@@ -11591,7 +11715,7 @@
         "h1": "Select your license",
         "description": "Find the right TeamViewer license that meets your organization&#x27;s requirements. Buy directly online or contact us via call or message.",
         "hash": "9ad3d95c6fc79c03c1f14ab017cf86a54bb19da60440617c37f6c3b8b77b92b9",
-        "size": 3193440,
+        "size": 3193848,
         "keywords": [
           "价格/套餐",
           "折扣",
@@ -11603,7 +11727,7 @@
           "无人值守",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:39.330787Z"
+        "collectedAt": "2026-12-08T11:33:05.150946Z"
       },
       "https://www.teamviewer.com/en/download/": {
         "url": "https://www.teamviewer.com/en/download/",
@@ -11613,7 +11737,7 @@
         "h1": "TeamViewer for Windows",
         "description": "Download the latest version of TeamViewer for Windows. Control and access your devices remotely.",
         "hash": "293b60df3cff99a6aaae42b0df7fb240018a4f8fde4eb94a68c0d5fd35f077de",
-        "size": 2116380,
+        "size": 2116445,
         "keywords": [
           "价格/套餐",
           "折扣",
@@ -11624,7 +11748,7 @@
           "远程支持",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:39.540788Z"
+        "collectedAt": "2026-12-08T11:33:05.333474Z"
       }
     },
     "anydesk": {
@@ -11638,7 +11762,7 @@
         "hash": "",
         "size": 0,
         "keywords": [],
-        "collectedAt": "2026-12-07T09:19:39.614868Z"
+        "collectedAt": "2026-12-08T11:33:05.391920Z"
       },
       "https://anydesk.com/en/pricing": {
         "url": "https://anydesk.com/en/pricing",
@@ -11650,7 +11774,7 @@
         "hash": "",
         "size": 0,
         "keywords": [],
-        "collectedAt": "2026-12-07T09:19:39.641207Z"
+        "collectedAt": "2026-12-08T11:33:05.409530Z"
       },
       "https://anydesk.com/en/downloads": {
         "url": "https://anydesk.com/en/downloads",
@@ -11662,7 +11786,7 @@
         "hash": "",
         "size": 0,
         "keywords": [],
-        "collectedAt": "2026-12-07T09:19:39.668744Z"
+        "collectedAt": "2026-12-08T11:33:05.433308Z"
       }
     },
     "splashtop": {
@@ -11673,7 +11797,7 @@
         "title": "Splashtop: Secure Remote Access & Remote Support Software",
         "h1": "Top rated remote access, support, and endpoint management software",
         "description": "Fast and secure solutions for remote work, remote support, remote learning & more at the best value. Splashtop remote access is #1 in user satisfaction.",
-        "hash": "7992e5b682c7d006de444cc2a353a967865291f6e3cc6d427319ddf238527570",
+        "hash": "5b43f5a9c4fe4872491fe5ec95f4b34cb55ff47d05b4654dd44147511792c3dc",
         "size": 448395,
         "keywords": [
           "价格/套餐",
@@ -11686,7 +11810,7 @@
           "无人值守",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:39.793799Z"
+        "collectedAt": "2026-12-08T11:33:05.573525Z"
       },
       "https://www.splashtop.com/pricing": {
         "url": "https://www.splashtop.com/pricing",
@@ -11695,7 +11819,7 @@
         "title": "Splashtop Pricing | Remote Access, Remote Support, Enterprise",
         "h1": "Splashtop Plans and Prices",
         "description": "Splashtop Pricing: Compare affordable remote desktop, remote access, and remote support software plans for individuals, teams, IT, MSPs, and enterprises.",
-        "hash": "79c15f6b65aba721440204d73d026624aa5b01fbfba25cc68a0ee20fffeaf21c",
+        "hash": "9365d699f4dfb96e1f346f8e7616cf5b8799d8e36e75b6f8e4947d9461989e0d",
         "size": 355774,
         "keywords": [
           "价格/套餐",
@@ -11708,7 +11832,7 @@
           "无人值守",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:39.846460Z"
+        "collectedAt": "2026-12-08T11:33:05.886323Z"
       },
       "https://www.splashtop.com/blog": {
         "url": "https://www.splashtop.com/blog",
@@ -11717,8 +11841,8 @@
         "title": "Splashtop Blog | Remote Access Trends & Insights",
         "h1": "Splashtop Blog",
         "description": "Learn about today&#x27;s remote access solutions! Get news and updates on how Splashtop is changing the future of remote access.",
-        "hash": "f0af3de0002715ed001d01b9593e1a6e250bfee4ed85ca11193cfe58c672c908",
-        "size": 380024,
+        "hash": "a708e27479a27d71031fd556d6fb5b29c629bd569ac1522ae9b54491e6bff295",
+        "size": 380301,
         "keywords": [
           "价格/套餐",
           "折扣",
@@ -11729,7 +11853,7 @@
           "远程支持",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:39.925609Z"
+        "collectedAt": "2026-12-08T11:33:06.242749Z"
       }
     },
     "remotepc": {
@@ -11751,7 +11875,7 @@
           "远程支持",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:39.968583Z"
+        "collectedAt": "2026-12-08T11:33:06.327554Z"
       },
       "https://www.remotepc.com/pricing": {
         "url": "https://www.remotepc.com/pricing",
@@ -11772,7 +11896,7 @@
           "远程支持",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:40.061885Z"
+        "collectedAt": "2026-12-08T11:33:06.635415Z"
       },
       "https://www.remotepc.com/download": {
         "url": "https://www.remotepc.com/download",
@@ -11790,7 +11914,7 @@
           "企业版",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:40.131149Z"
+        "collectedAt": "2026-12-08T11:33:06.691114Z"
       }
     },
     "rustdesk": {
@@ -11814,7 +11938,7 @@
           "无人值守",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:40.461495Z"
+        "collectedAt": "2026-12-08T11:33:07.030829Z"
       },
       "https://rustdesk.com/pricing.html": {
         "url": "https://rustdesk.com/pricing.html",
@@ -11835,7 +11959,7 @@
           "无人值守",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:41.327297Z"
+        "collectedAt": "2026-12-08T11:33:07.845268Z"
       },
       "https://rustdesk.com/blog/": {
         "url": "https://rustdesk.com/blog/",
@@ -11856,7 +11980,7 @@
           "无人值守",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:41.669336Z"
+        "collectedAt": "2026-12-08T11:33:08.535651Z"
       }
     },
     "chrome-remote-desktop": {
@@ -11867,8 +11991,8 @@
         "title": "Chrome Remote Desktop",
         "h1": "",
         "description": "",
-        "hash": "bf27a56405d8ad75cd84fd85c756f913f9f83f4e0176152e7356e3b4be0e4ca3",
-        "size": 469362,
+        "hash": "7f75d0235f2f76faf7b1463964d5050e7b21dd8ec35adf391be27553f7abfbab",
+        "size": 470820,
         "keywords": [
           "折扣",
           "下载入口",
@@ -11876,7 +12000,7 @@
           "远程支持",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:41.822342Z"
+        "collectedAt": "2026-12-08T11:33:08.717553Z"
       }
     },
     "zoho-assist": {
@@ -11887,7 +12011,7 @@
         "title": "Best Remote Access Software | Remote Support Software - Zoho Assist",
         "h1": "Enterprise-grade remote support and unattended remote access software",
         "description": "Zoho Assist is a secure and easy-to-use remote desktop software for IT and support teams. Access, control, and troubleshoot devices from anywhere with Zoho Assist.",
-        "hash": "de4b6763da5a4ee89b2b09a8ca3a572cc07e64b46a4fb75392a9e68b93eeb703",
+        "hash": "b510b716bd00bbc24b06178f6d9cb62c5c14a66b2fff4da5caf06d04ea15daf8",
         "size": 39946,
         "keywords": [
           "价格/套餐",
@@ -11900,7 +12024,7 @@
           "无人值守",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:41.965944Z"
+        "collectedAt": "2026-12-08T11:33:08.846795Z"
       },
       "https://www.zoho.com/assist/pricing.html": {
         "url": "https://www.zoho.com/assist/pricing.html",
@@ -11909,7 +12033,7 @@
         "title": "Zoho Assist pricing | Free and affordable editions",
         "h1": "15-day free trial. No credit card required.",
         "description": "Check out the plans and pricing of Zoho Assist, a free remote support and unattended access software, here.You can choose either Remote Support or Unattended Access or both.",
-        "hash": "51794d1d4c3a8161219df7894195aeb8fbc6766f28b5bad67a93284cf4b4ba05",
+        "hash": "7632774e92eeb8fa1a1a31e4e08a942d5244621a8ae86676492680b05e3a9b4f",
         "size": 30149,
         "keywords": [
           "价格/套餐",
@@ -11922,7 +12046,7 @@
           "无人值守",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:42.067496Z"
+        "collectedAt": "2026-12-08T11:33:08.936441Z"
       },
       "https://www.zoho.com/assist/resources/": {
         "url": "https://www.zoho.com/assist/resources/",
@@ -11934,7 +12058,7 @@
         "hash": "",
         "size": 0,
         "keywords": [],
-        "collectedAt": "2026-12-07T09:19:42.169038Z"
+        "collectedAt": "2026-12-08T11:33:09.017009Z"
       }
     },
     "deskin": {
@@ -11958,7 +12082,7 @@
           "无人值守",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:42.404581Z"
+        "collectedAt": "2026-12-08T11:33:09.647805Z"
       },
       "https://deskin.io/pricing/deskin-personal": {
         "url": "https://deskin.io/pricing/deskin-personal",
@@ -11978,7 +12102,7 @@
           "无人值守",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:42.526611Z"
+        "collectedAt": "2026-12-08T11:33:09.920916Z"
       },
       "https://deskin.io/download/deskin-personal": {
         "url": "https://deskin.io/download/deskin-personal",
@@ -11998,7 +12122,7 @@
           "无人值守",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:42.727371Z"
+        "collectedAt": "2026-12-08T11:33:10.096983Z"
       },
       "https://deskin.io/resource/blog": {
         "url": "https://deskin.io/resource/blog",
@@ -12008,7 +12132,7 @@
         "h1": "Blog",
         "description": "Explore remote desktop tips, gaming guides, and productivity hacks. DeskIn Blog helps you work, game, and connect from anywhere.",
         "hash": "a2d4a847446a798a4e7416e91b4133f5322d3ffe6edb573b74b5a5204d5eface",
-        "size": 1580339,
+        "size": 1634137,
         "keywords": [
           "价格/套餐",
           "折扣",
@@ -12018,7 +12142,7 @@
           "无人值守",
           "AI"
         ],
-        "collectedAt": "2026-12-07T09:19:42.862620Z"
+        "collectedAt": "2026-12-08T11:33:10.303895Z"
       }
     }
   },
@@ -12035,10 +12159,10 @@
     "googlePlayScraper": "ok_google_apps_6",
     "youtubeFree": "not_configured",
     "brandSerp": "ok_searches_0_errors_16",
-    "contentSources": "ok_items_41_errors_3",
+    "contentSources": "ok_items_36_errors_3",
     "websitePages": "ok_pages_23_errors_4",
-    "googleNewsRss": "ok_requests_16_items_7",
-    "aiInsights": "error_HTTP Error 503: Service Unavailable"
+    "googleNewsRss": "ok_requests_16_items_12",
+    "aiInsights": "error_The read operation timed out"
   },
   "brandSerpSnapshots": {
     "US|teamviewer|TeamViewer": {
@@ -14047,7 +14171,7 @@
       "url": "https://www.teamviewer.com/en/resources/reports/gartner-magic-quadrant-2026",
       "publishedDate": null,
       "market": "Global",
-      "collectedAt": "2026-12-07T09:19:44.273356Z",
+      "collectedAt": "2026-12-08T11:33:12.018098Z",
       "rankedKeywords": []
     },
     {
@@ -14059,7 +14183,7 @@
       "url": "https://www.teamviewer.com/en/resources/trust-center",
       "publishedDate": null,
       "market": "Global",
-      "collectedAt": "2026-12-07T09:19:46.228558Z",
+      "collectedAt": "2026-12-08T11:33:13.393820Z",
       "rankedKeywords": []
     },
     {
@@ -14071,7 +14195,7 @@
       "url": "https://www.teamviewer.com/en/resources/events/fastforward",
       "publishedDate": null,
       "market": "Global",
-      "collectedAt": "2026-12-07T09:19:46.372728Z",
+      "collectedAt": "2026-12-08T11:33:13.889498Z",
       "rankedKeywords": []
     },
     {
@@ -14083,7 +14207,7 @@
       "url": "https://www.teamviewer.com/en/resources/teamviewer-user-focus-program",
       "publishedDate": null,
       "market": "Global",
-      "collectedAt": "2026-12-07T09:19:48.770500Z",
+      "collectedAt": "2026-12-08T11:33:15.339610Z",
       "rankedKeywords": []
     },
     {
@@ -14095,7 +14219,19 @@
       "url": "https://www.splashtop.com/blog/slow-intune-app-packaging-third-party-apps-exposed",
       "publishedDate": "2026-10-16",
       "market": "US",
-      "collectedAt": "2026-12-07T09:19:49.414781Z",
+      "collectedAt": "2026-12-08T11:33:15.944720Z",
+      "rankedKeywords": []
+    },
+    {
+      "competitorId": "splashtop",
+      "competitorName": "Splashtop",
+      "sourceType": "blog",
+      "sourceUrl": "https://www.splashtop.com/blog",
+      "title": "Bomgar Appliance Replacement",
+      "url": "https://www.splashtop.com/blog/bomgar-appliance-replacement",
+      "publishedDate": "2026-12-07",
+      "market": "US",
+      "collectedAt": "2026-12-08T11:33:16.315717Z",
       "rankedKeywords": []
     },
     {
@@ -14105,9 +14241,9 @@
       "sourceUrl": "https://www.splashtop.com/blog",
       "title": "Teamviewer 13 14 Upgrade Offer",
       "url": "https://www.splashtop.com/blog/teamviewer-13-14-upgrade-offer",
-      "publishedDate": "2026-12-04",
+      "publishedDate": null,
       "market": "US",
-      "collectedAt": "2026-12-07T09:19:49.573933Z",
+      "collectedAt": "2026-12-08T11:33:16.604038Z",
       "rankedKeywords": []
     },
     {
@@ -14119,7 +14255,7 @@
       "url": "https://www.splashtop.com/blog/beyondtrust-perpetual-license-end-of-life",
       "publishedDate": null,
       "market": "US",
-      "collectedAt": "2026-12-07T09:19:49.836057Z",
+      "collectedAt": "2026-12-08T11:33:16.896712Z",
       "rankedKeywords": []
     },
     {
@@ -14131,7 +14267,7 @@
       "url": "https://www.splashtop.com/blog/endpoint-management-vs-endpoint-security",
       "publishedDate": null,
       "market": "US",
-      "collectedAt": "2026-12-07T09:19:50.091552Z",
+      "collectedAt": "2026-12-08T11:33:17.232472Z",
       "rankedKeywords": []
     },
     {
@@ -14143,7 +14279,7 @@
       "url": "https://www.splashtop.com/blog/aem-vs-rmm",
       "publishedDate": null,
       "market": "US",
-      "collectedAt": "2026-12-07T09:19:50.310710Z",
+      "collectedAt": "2026-12-08T11:33:17.525676Z",
       "rankedKeywords": []
     },
     {
@@ -14155,7 +14291,7 @@
       "url": "https://www.splashtop.com/blog/ai-scams-2026-report-findings",
       "publishedDate": null,
       "market": "US",
-      "collectedAt": "2026-12-07T09:19:50.571412Z",
+      "collectedAt": "2026-12-08T11:33:17.525736Z",
       "rankedKeywords": []
     },
     {
@@ -14167,7 +14303,7 @@
       "url": "https://www.splashtop.com/blog/lessons-sckit-attacks-on-screenconnect",
       "publishedDate": null,
       "market": "US",
-      "collectedAt": "2026-12-07T09:19:50.571538Z",
+      "collectedAt": "2026-12-08T11:33:17.525770Z",
       "rankedKeywords": []
     },
     {
@@ -14179,7 +14315,7 @@
       "url": "https://www.splashtop.com/blog/microsoft-365-outage-intune-patching",
       "publishedDate": null,
       "market": "US",
-      "collectedAt": "2026-12-07T09:19:50.571622Z",
+      "collectedAt": "2026-12-08T11:33:17.525800Z",
       "rankedKeywords": []
     },
     {
@@ -14191,7 +14327,7 @@
       "url": "https://www.splashtop.com/blog/sccm-application-deployment",
       "publishedDate": null,
       "market": "US",
-      "collectedAt": "2026-12-07T09:19:50.571698Z",
+      "collectedAt": "2026-12-08T11:33:17.525827Z",
       "rankedKeywords": []
     },
     {
@@ -14203,7 +14339,7 @@
       "url": "https://www.splashtop.com/blog/patch-tuesday-november-2026",
       "publishedDate": null,
       "market": "US",
-      "collectedAt": "2026-12-07T09:19:50.571774Z",
+      "collectedAt": "2026-12-08T11:33:17.525856Z",
       "rankedKeywords": []
     },
     {
@@ -14215,7 +14351,7 @@
       "url": "https://www.splashtop.com/blog/msi-vs-exe-installer",
       "publishedDate": null,
       "market": "US",
-      "collectedAt": "2026-12-07T09:19:50.571846Z",
+      "collectedAt": "2026-12-08T11:33:17.525882Z",
       "rankedKeywords": []
     },
     {
@@ -14227,19 +14363,7 @@
       "url": "https://www.splashtop.com/foxpass/blog/why-peap-mschapv2-fails-windows-11",
       "publishedDate": null,
       "market": "US",
-      "collectedAt": "2026-12-07T09:19:50.571929Z",
-      "rankedKeywords": []
-    },
-    {
-      "competitorId": "splashtop",
-      "competitorName": "Splashtop",
-      "sourceType": "blog",
-      "sourceUrl": "https://www.splashtop.com/blog",
-      "title": "Psadt Intune",
-      "url": "https://www.splashtop.com/blog/psadt-intune",
-      "publishedDate": null,
-      "market": "US",
-      "collectedAt": "2026-12-07T09:19:50.572007Z",
+      "collectedAt": "2026-12-08T11:33:17.525917Z",
       "rankedKeywords": []
     },
     {
@@ -14251,7 +14375,7 @@
       "url": "https://rustdesk.com/blog/rustdesk-1-5-0-webrtc-qos",
       "publishedDate": null,
       "market": "Global",
-      "collectedAt": "2026-12-07T09:19:52.030500Z",
+      "collectedAt": "2026-12-08T11:33:19.281680Z",
       "rankedKeywords": []
     },
     {
@@ -14263,7 +14387,7 @@
       "url": "https://rustdesk.com/blog/unattended-remote-access-wayland",
       "publishedDate": null,
       "market": "Global",
-      "collectedAt": "2026-12-07T09:19:54.375748Z",
+      "collectedAt": "2026-12-08T11:33:22.086614Z",
       "rankedKeywords": []
     },
     {
@@ -14275,7 +14399,7 @@
       "url": "https://rustdesk.com/blog/rustdesk-vs-vnc",
       "publishedDate": null,
       "market": "Global",
-      "collectedAt": "2026-12-07T09:19:55.583234Z",
+      "collectedAt": "2026-12-08T11:33:23.224683Z",
       "rankedKeywords": []
     },
     {
@@ -14287,7 +14411,7 @@
       "url": "https://rustdesk.com/blog/rustdesk-vs-screenconnect",
       "publishedDate": null,
       "market": "Global",
-      "collectedAt": "2026-12-07T09:19:55.583509Z",
+      "collectedAt": "2026-12-08T11:33:23.224795Z",
       "rankedKeywords": []
     },
     {
@@ -14299,7 +14423,7 @@
       "url": "https://rustdesk.com/blog/rustdesk-scale-50000-200000-devices",
       "publishedDate": null,
       "market": "Global",
-      "collectedAt": "2026-12-07T09:19:55.583699Z",
+      "collectedAt": "2026-12-08T11:33:23.224868Z",
       "rankedKeywords": []
     },
     {
@@ -14311,7 +14435,7 @@
       "url": "https://rustdesk.com/blog/rustdesk-for-linux",
       "publishedDate": null,
       "market": "Global",
-      "collectedAt": "2026-12-07T09:19:55.583878Z",
+      "collectedAt": "2026-12-08T11:33:23.224941Z",
       "rankedKeywords": []
     },
     {
@@ -14323,7 +14447,91 @@
       "url": "https://rustdesk.com/blog/2",
       "publishedDate": null,
       "market": "Global",
-      "collectedAt": "2026-12-07T09:19:55.584056Z",
+      "collectedAt": "2026-12-08T11:33:23.225016Z",
+      "rankedKeywords": []
+    },
+    {
+      "competitorId": "deskin",
+      "competitorName": "DeskIn",
+      "sourceType": "blog",
+      "sourceUrl": "https://deskin.io/resource/blog",
+      "title": "How To Play Gta V On Mobile",
+      "url": "https://deskin.io/resource/blog/how-to-play-gta-v-on-mobile",
+      "publishedDate": null,
+      "market": "TW",
+      "collectedAt": "2026-12-08T11:33:24.241869Z",
+      "rankedKeywords": []
+    },
+    {
+      "competitorId": "deskin",
+      "competitorName": "DeskIn",
+      "sourceType": "blog",
+      "sourceUrl": "https://deskin.io/resource/blog",
+      "title": "2 Easy Ways to Play Steam Games Remotely Anytime, Anywhere",
+      "url": "https://deskin.io/resource/blog/steam-remote-play",
+      "publishedDate": null,
+      "market": "TW",
+      "collectedAt": "2026-12-08T11:33:24.724554Z",
+      "rankedKeywords": []
+    },
+    {
+      "competitorId": "deskin",
+      "competitorName": "DeskIn",
+      "sourceType": "blog",
+      "sourceUrl": "https://deskin.io/resource/blog",
+      "title": "how to control remote PC games with a local gamepad.",
+      "url": "https://deskin.io/resource/blog/how-to-control-remote-pc-games-with-a-local-gamepad",
+      "publishedDate": null,
+      "market": "TW",
+      "collectedAt": "2026-12-08T11:33:24.943994Z",
+      "rankedKeywords": []
+    },
+    {
+      "competitorId": "deskin",
+      "competitorName": "DeskIn",
+      "sourceType": "blog",
+      "sourceUrl": "https://deskin.io/resource/blog",
+      "title": "See how to create a custom game keyboard.",
+      "url": "https://deskin.io/resource/blog/how-to-use-customized-gaming-keyboard-and-hotkey-to-play-pc-game-on-phone",
+      "publishedDate": null,
+      "market": "TW",
+      "collectedAt": "2026-12-08T11:33:25.164575Z",
+      "rankedKeywords": []
+    },
+    {
+      "competitorId": "deskin",
+      "competitorName": "DeskIn",
+      "sourceType": "blog",
+      "sourceUrl": "https://deskin.io/resource/blog",
+      "title": "how to set up dual monitors for gaming",
+      "url": "https://deskin.io/resource/blog/set-up-dual-monitor-for-gaming",
+      "publishedDate": null,
+      "market": "TW",
+      "collectedAt": "2026-12-08T11:33:25.321995Z",
+      "rankedKeywords": []
+    },
+    {
+      "competitorId": "deskin",
+      "competitorName": "DeskIn",
+      "sourceType": "blog",
+      "sourceUrl": "https://deskin.io/resource/blog",
+      "title": "How To Play Gta 6 On Mobile",
+      "url": "https://deskin.io/resource/blog/how-to-play-gta-6-on-mobile",
+      "publishedDate": null,
+      "market": "TW",
+      "collectedAt": "2026-12-08T11:33:25.322128Z",
+      "rankedKeywords": []
+    },
+    {
+      "competitorId": "deskin",
+      "competitorName": "DeskIn",
+      "sourceType": "blog",
+      "sourceUrl": "https://deskin.io/resource/blog",
+      "title": "Wake-on-LAN",
+      "url": "https://deskin.io/resource/blog/how-to-remote-boot-pc-using-deskin-wake-on-lan-set-up-guide",
+      "publishedDate": null,
+      "market": "TW",
+      "collectedAt": "2026-12-08T11:33:25.322250Z",
       "rankedKeywords": []
     },
     {
@@ -14335,7 +14543,19 @@
       "url": "https://deskin.io/resource/blog/how-to-fix-maplestory-mobile-overheating",
       "publishedDate": null,
       "market": "TW",
-      "collectedAt": "2026-12-07T09:19:56.486570Z",
+      "collectedAt": "2026-12-08T11:33:25.322368Z",
+      "rankedKeywords": []
+    },
+    {
+      "competitorId": "deskin",
+      "competitorName": "DeskIn",
+      "sourceType": "blog",
+      "sourceUrl": "https://deskin.io/resource/blog",
+      "title": "How to Play Every MapleStory Version on iPhone, iPad, and Android",
+      "url": "https://deskin.io/resource/blog/how-to-play-maplestory-on-mobile",
+      "publishedDate": null,
+      "market": "TW",
+      "collectedAt": "2026-12-08T11:33:25.322399Z",
       "rankedKeywords": []
     },
     {
@@ -14347,7 +14567,7 @@
       "url": "https://deskin.io/resource/blog/how-to-play-maplestory-on-mac",
       "publishedDate": null,
       "market": "TW",
-      "collectedAt": "2026-12-07T09:19:56.925353Z",
+      "collectedAt": "2026-12-08T11:33:25.322422Z",
       "rankedKeywords": []
     },
     {
@@ -14359,19 +14579,7 @@
       "url": "https://deskin.io/resource/blog/how-to-play-maplestory-with-game-controller-on-mac",
       "publishedDate": null,
       "market": "TW",
-      "collectedAt": "2026-12-07T09:19:57.111687Z",
-      "rankedKeywords": []
-    },
-    {
-      "competitorId": "deskin",
-      "competitorName": "DeskIn",
-      "sourceType": "blog",
-      "sourceUrl": "https://deskin.io/resource/blog",
-      "title": "custom game keyboard guide",
-      "url": "https://deskin.io/resource/blog/how-to-use-customized-gaming-keyboard-and-hotkey-to-play-pc-game-on-phone",
-      "publishedDate": null,
-      "market": "TW",
-      "collectedAt": "2026-12-07T09:19:57.381759Z",
+      "collectedAt": "2026-12-08T11:33:25.322456Z",
       "rankedKeywords": []
     },
     {
@@ -14383,153 +14591,100 @@
       "url": "https://deskin.io/resource/blog/what-is-the-difference-between-maplestory-world-and-maplestory-artale",
       "publishedDate": null,
       "market": "TW",
-      "collectedAt": "2026-12-07T09:19:57.482247Z",
-      "rankedKeywords": []
-    },
-    {
-      "competitorId": "deskin",
-      "competitorName": "DeskIn",
-      "sourceType": "blog",
-      "sourceUrl": "https://deskin.io/resource/blog",
-      "title": "How to Control Remote PC Games with a Local Gamepad",
-      "url": "https://deskin.io/resource/blog/how-to-control-remote-pc-games-with-a-local-gamepad",
-      "publishedDate": null,
-      "market": "TW",
-      "collectedAt": "2026-12-07T09:19:57.482487Z",
-      "rankedKeywords": []
-    },
-    {
-      "competitorId": "deskin",
-      "competitorName": "DeskIn",
-      "sourceType": "blog",
-      "sourceUrl": "https://deskin.io/resource/blog",
-      "title": "How To Claim Valorant Gift Packs On Mobile",
-      "url": "https://deskin.io/resource/blog/how-to-claim-valorant-gift-packs-on-mobile",
-      "publishedDate": null,
-      "market": "TW",
-      "collectedAt": "2026-12-07T09:19:57.482567Z",
-      "rankedKeywords": []
-    },
-    {
-      "competitorId": "deskin",
-      "competitorName": "DeskIn",
-      "sourceType": "blog",
-      "sourceUrl": "https://deskin.io/resource/blog",
-      "title": "Play Pubg Pc On Ipad Mobile",
-      "url": "https://deskin.io/resource/blog/play-pubg-pc-on-ipad-mobile",
-      "publishedDate": null,
-      "market": "TW",
-      "collectedAt": "2026-12-07T09:19:57.482664Z",
-      "rankedKeywords": []
-    },
-    {
-      "competitorId": "deskin",
-      "competitorName": "DeskIn",
-      "sourceType": "blog",
-      "sourceUrl": "https://deskin.io/resource/blog",
-      "title": "Wake-on-LAN setup guide",
-      "url": "https://deskin.io/resource/blog/how-to-remote-boot-pc-using-deskin-wake-on-lan-set-up-guide",
-      "publishedDate": null,
-      "market": "TW",
-      "collectedAt": "2026-12-07T09:19:57.483071Z",
-      "rankedKeywords": []
-    },
-    {
-      "competitorId": "deskin",
-      "competitorName": "DeskIn",
-      "sourceType": "blog",
-      "sourceUrl": "https://deskin.io/resource/blog",
-      "title": "Play Palworld On Mac Ipad Mobile",
-      "url": "https://deskin.io/resource/blog/play-palworld-on-mac-ipad-mobile",
-      "publishedDate": null,
-      "market": "TW",
-      "collectedAt": "2026-12-07T09:19:57.483192Z",
-      "rankedKeywords": []
-    },
-    {
-      "competitorId": "deskin",
-      "competitorName": "DeskIn",
-      "sourceType": "blog",
-      "sourceUrl": "https://deskin.io/resource/blog",
-      "title": "Play Cyberpunk 2077 On Mac Ipad",
-      "url": "https://deskin.io/resource/blog/play-cyberpunk-2077-on-mac-ipad",
-      "publishedDate": null,
-      "market": "TW",
-      "collectedAt": "2026-12-07T09:19:57.483330Z",
-      "rankedKeywords": []
-    },
-    {
-      "competitorId": "deskin",
-      "competitorName": "DeskIn",
-      "sourceType": "blog",
-      "sourceUrl": "https://deskin.io/resource/blog",
-      "title": "Play Rust On Mobile Ipad",
-      "url": "https://deskin.io/resource/blog/play-rust-on-mobile-ipad",
-      "publishedDate": null,
-      "market": "TW",
-      "collectedAt": "2026-12-07T09:19:57.483408Z",
-      "rankedKeywords": []
-    },
-    {
-      "competitorId": "deskin",
-      "competitorName": "DeskIn",
-      "sourceType": "blog",
-      "sourceUrl": "https://deskin.io/resource/blog",
-      "title": "Play Rainbow Six Siege On Mac Ipad",
-      "url": "https://deskin.io/resource/blog/play-rainbow-six-siege-on-mac-ipad",
-      "publishedDate": null,
-      "market": "TW",
-      "collectedAt": "2026-12-07T09:19:57.483486Z",
-      "rankedKeywords": []
-    },
-    {
-      "competitorId": "deskin",
-      "competitorName": "DeskIn",
-      "sourceType": "blog",
-      "sourceUrl": "https://deskin.io/resource/blog",
-      "title": "Play Spider Man 2 On Mac Ipad",
-      "url": "https://deskin.io/resource/blog/play-spider-man-2-on-mac-ipad",
-      "publishedDate": null,
-      "market": "TW",
-      "collectedAt": "2026-12-07T09:19:57.483562Z",
-      "rankedKeywords": []
-    },
-    {
-      "competitorId": "deskin",
-      "competitorName": "DeskIn",
-      "sourceType": "blog",
-      "sourceUrl": "https://deskin.io/resource/blog",
-      "title": "Play Gears Of War E Day On Mobile",
-      "url": "https://deskin.io/resource/blog/play-gears-of-war-e-day-on-mobile",
-      "publishedDate": null,
-      "market": "TW",
-      "collectedAt": "2026-12-07T09:19:57.483639Z",
-      "rankedKeywords": []
-    },
-    {
-      "competitorId": "deskin",
-      "competitorName": "DeskIn",
-      "sourceType": "blog",
-      "sourceUrl": "https://deskin.io/resource/blog",
-      "title": "Remote Play Lineage Classic On Mac Mobile",
-      "url": "https://deskin.io/resource/blog/remote-play-lineage-classic-on-mac-mobile",
-      "publishedDate": null,
-      "market": "TW",
-      "collectedAt": "2026-12-07T09:19:57.483708Z",
-      "rankedKeywords": []
-    },
-    {
-      "competitorId": "deskin",
-      "competitorName": "DeskIn",
-      "sourceType": "blog",
-      "sourceUrl": "https://deskin.io/resource/blog",
-      "title": "remote gaming and cloud gaming",
-      "url": "https://deskin.io/resource/blog/remote-gaming-vs-cloud-gaming",
-      "publishedDate": null,
-      "market": "TW",
-      "collectedAt": "2026-12-07T09:19:57.483817Z",
+      "collectedAt": "2026-12-08T11:33:25.322544Z",
       "rankedKeywords": []
     }
   ],
-  "contentChanges": []
+  "contentChanges": [
+    {
+      "type": "suspected_new_content",
+      "competitorId": "splashtop",
+      "competitorName": "Splashtop",
+      "sourceType": "blog",
+      "sourceUrl": "https://www.splashtop.com/blog",
+      "title": "Bomgar Appliance Replacement",
+      "url": "https://www.splashtop.com/blog/bomgar-appliance-replacement",
+      "publishedDate": "2026-12-07",
+      "market": "US",
+      "collectedAt": "2026-12-08T11:33:16.315717Z",
+      "rankedKeywords": [],
+      "impact": "High",
+      "detectedAt": "2026-12-08T11:33:17.526769Z"
+    },
+    {
+      "type": "first_seen_content",
+      "competitorId": "deskin",
+      "competitorName": "DeskIn",
+      "sourceType": "blog",
+      "sourceUrl": "https://deskin.io/resource/blog",
+      "title": "How To Play Gta V On Mobile",
+      "url": "https://deskin.io/resource/blog/how-to-play-gta-v-on-mobile",
+      "publishedDate": null,
+      "market": "TW",
+      "collectedAt": "2026-12-08T11:33:24.241869Z",
+      "rankedKeywords": [],
+      "impact": "Low",
+      "detectedAt": "2026-12-08T11:33:25.323080Z"
+    },
+    {
+      "type": "first_seen_content",
+      "competitorId": "deskin",
+      "competitorName": "DeskIn",
+      "sourceType": "blog",
+      "sourceUrl": "https://deskin.io/resource/blog",
+      "title": "2 Easy Ways to Play Steam Games Remotely Anytime, Anywhere",
+      "url": "https://deskin.io/resource/blog/steam-remote-play",
+      "publishedDate": null,
+      "market": "TW",
+      "collectedAt": "2026-12-08T11:33:24.724554Z",
+      "rankedKeywords": [],
+      "impact": "Low",
+      "detectedAt": "2026-12-08T11:33:25.323245Z"
+    },
+    {
+      "type": "first_seen_content",
+      "competitorId": "deskin",
+      "competitorName": "DeskIn",
+      "sourceType": "blog",
+      "sourceUrl": "https://deskin.io/resource/blog",
+      "title": "how to set up dual monitors for gaming",
+      "url": "https://deskin.io/resource/blog/set-up-dual-monitor-for-gaming",
+      "publishedDate": null,
+      "market": "TW",
+      "collectedAt": "2026-12-08T11:33:25.321995Z",
+      "rankedKeywords": [],
+      "impact": "Low",
+      "detectedAt": "2026-12-08T11:33:25.323689Z"
+    },
+    {
+      "type": "first_seen_content",
+      "competitorId": "deskin",
+      "competitorName": "DeskIn",
+      "sourceType": "blog",
+      "sourceUrl": "https://deskin.io/resource/blog",
+      "title": "How To Play Gta 6 On Mobile",
+      "url": "https://deskin.io/resource/blog/how-to-play-gta-6-on-mobile",
+      "publishedDate": null,
+      "market": "TW",
+      "collectedAt": "2026-12-08T11:33:25.322128Z",
+      "rankedKeywords": [],
+      "impact": "Low",
+      "detectedAt": "2026-12-08T11:33:25.323835Z"
+    },
+    {
+      "type": "first_seen_content",
+      "competitorId": "deskin",
+      "competitorName": "DeskIn",
+      "sourceType": "blog",
+      "sourceUrl": "https://deskin.io/resource/blog",
+      "title": "How to Play Every MapleStory Version on iPhone, iPad, and Android",
+      "url": "https://deskin.io/resource/blog/how-to-play-maplestory-on-mobile",
+      "publishedDate": null,
+      "market": "TW",
+      "collectedAt": "2026-12-08T11:33:25.322399Z",
+      "rankedKeywords": [],
+      "impact": "Low",
+      "detectedAt": "2026-12-08T11:33:25.324267Z"
+    }
+  ]
 }
